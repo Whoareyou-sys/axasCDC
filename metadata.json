@@ -1,0 +1,6 @@
+{
+  "name": "WebBrowser Pro Speedtest",
+  "description": "Modern web-based browser interface with built-in speed test functionality.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

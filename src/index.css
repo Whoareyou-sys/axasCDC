@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Playfair+Display:ital,wght@1,400;1,700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --font-serif: "Playfair Display", ui-serif, Georgia, serif;
+}
+
+:root {
+  --background: 220 15% 5%;
+  --foreground: 210 20% 98%;
+  --card: 220 15% 10%;
+  --card-foreground: 210 20% 98%;
+  --popover: 220 15% 8%;
+  --popover-foreground: 210 20% 98%;
+  --primary: 160 84% 39%;
+  --primary-foreground: 220 15% 5%;
+  --secondary: 215 15% 15%;
+  --secondary-foreground: 210 20% 98%;
+  --muted: 215 15% 12%;
+  --muted-foreground: 215 15% 50%;
+  --accent: 160 84% 39%;
+  --accent-foreground: 220 15% 5%;
+  --destructive: 0 84.2% 60.2%;
+  --destructive-foreground: 210 20% 98%;
+  --border: 215 15% 15%;
+  --input: 215 15% 15%;
+  --ring: 160 84% 39%;
+  --radius: 0.75rem;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #0A0B0D;
+  color: #E2E8F0;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
